@@ -1,0 +1,6 @@
+{
+  "name": "Automate Better — The n8n Debugging & Reliability Kit",
+  "description": "A practical debugging toolkit for n8n builders who want to understand workflow failures, troubleshoot common errors, and build reliable automations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
